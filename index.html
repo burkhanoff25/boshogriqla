@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keldi-Ketdi — Davomat</title>
+    <meta name="claude:search" content="Qorong'i rejimdagi davomat sahifasi: xodimlar qo'shiladi va har biri uchun Keldi yoki Ketdi tugmasi bosilib vaqti yoziladi. Tepada jonli soat va statistika, pastda bugungi tarix. Attendance check-in/check-out tracker.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top">
+        <h1>Keldi<span>·</span>Ketdi</h1>
+        <div id="clock" class="clock">--:--:--</div>
+    </header>
+
+    <main>
+        <section class="card">
+            <form id="addForm" class="add">
+                <input id="nameInput" type="text" placeholder="Xodim ismi..." required>
+                <button type="submit">Qo'shish</button>
+            </form>
+            <div class="stats">
+                <div><b id="sTotal">0</b><small>Jami</small></div>
+                <div class="in"><b id="sIn">0</b><small>Keldi</small></div>
+                <div class="out"><b id="sOut">0</b><small>Ketdi</small></div>
+                <div class="none"><b id="sNone">0</b><small>Kelmadi</small></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Xodimlar</h2>
+            <ul id="people" class="people"></ul>
+            <p id="empty" class="muted">Hali xodim yo'q. Yuqoridan qo'shing.</p>
+        </section>
+
+        <section class="card">
+            <div class="row">
+                <h2>Bugungi tarix</h2>
+                <button id="clearLog" class="ghost">Tozalash</button>
+            </div>
+            <ul id="log" class="log"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
